@@ -91,7 +91,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Bangkok Nightlife Guide",
-      "item": "https://bangkoknightguide.com/en/"
+      "item": "https://bangkoknightguide.com/"
     },
     {
       "@type": "ListItem",
@@ -121,7 +121,7 @@
       "name": "Should I bring cash or a card?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cash in Thai baht is the norm. Some venues take cards, often with a surcharge, and smaller places may not take them at all. Carrying 1.2 to 1.5 times your intended budget in cash is the safe approach."
+        "text": "Cash in Thai THB is the norm. Some venues take cards, often with a surcharge, and smaller places may not take them at all. Carrying 1.2 to 1.5 times your intended budget in cash is the safe approach."
       }
     },
     {
@@ -602,11 +602,12 @@ footer {
 <!-- Header -->
 <header>
   <div class="header-inner">
-    <a class="site-logo" href="/en/">Bangkok <span>Night</span> Guide</a>
+    <a class="site-logo" href="/">Bangkok <span>Night</span> Guide</a>
     <nav class="header-nav">
-      <a href="/en/">Nightlife Guide</a>
+      <a href="/">Nightlife Guide</a>
       <a href="/en/japanese-kyabakura.html">Japanese Hostess Bars</a>
-      <a href="/en/nightlife-budget.html">Budget Guide</a>
+      <a href="/en/nightlife-budget.html">Budget</a>
+      <a href="/en/nightlife-scams.html">Avoiding Trouble</a>
     </nav>
   </div>
 </header>
@@ -615,7 +616,7 @@ footer {
 <div class="hero">
   <div class="hero-inner">
     <div class="hero-breadcrumb">
-      <a href="/en/">Bangkok Nightlife Guide</a> <span>&rsaquo;</span>
+      <a href="/">Bangkok Nightlife Guide</a> <span>&rsaquo;</span>
       Budget Guide
     </div>
     <div class="hero-category">Budget Guide</div>
@@ -669,7 +670,7 @@ footer {
           <div class="price-card-value">3,500-5,500 THB</div>
         </div>
       </div>
-      <p>All figures are per person with drinks, the 10% service charge and 7% VAT included, and dinner and transport excluded. Sharing a bottle across a group brings the per-person number down; a run of lady drinks pushes it up. The breakdown below shows where each baht goes.</p>
+      <p>All figures are per person with drinks, the 10% service charge and 7% VAT included, and dinner and transport excluded. Sharing a bottle across a group brings the per-person number down; a run of lady drinks pushes it up. The breakdown below shows where each THB goes.</p>
     </section>
 
     <!-- Section: Breakdown -->
@@ -728,7 +729,7 @@ footer {
     <!-- Section: Models -->
     <section id="models" class="fade-in">
       <h2>Three sample nights by budget</h2>
-      <p>The same street produces very different nights depending on where you put the money. Here are three easy-to-copy patterns, with the arithmetic behind each. Every figure below includes the 250 THB dinner and the 10% service charge and 7% VAT.</p>
+      <p>The same street produces very different nights depending on where you put the money. Here are three easy-to-copy patterns, with the arithmetic behind each. Every figure below includes the 250 THB dinner and the 10% service charge and 7% VAT. Note that the restaurants recommended in our dinner section run 2,000-3,000 THB per person on their own; the figures below assume a street-level local restaurant at under 250 THB.</p>
       <div class="price-card" style="text-align:left;margin-bottom:14px;">
         <div class="price-card-label">1. The night you look around</div>
         <div class="price-card-value" style="margin-bottom:8px;">roughly 1,500-2,500 THB</div>
@@ -800,7 +801,7 @@ footer {
       <h2>Frequently asked questions</h2>
 
       <div class="faq-item">
-        <button class="faq-question" onclick="this.parentElement.classList.toggle(&#39;open&#39;)">
+        <button class="faq-question" aria-expanded="false" onclick="var o=this.parentElement.classList.toggle(&#39;open&#39;);this.setAttribute(&#39;aria-expanded&#39;,o)">
           How much does a night out in Bangkok cost?
         </button>
         <div class="faq-answer">
@@ -809,16 +810,16 @@ footer {
       </div>
 
       <div class="faq-item">
-        <button class="faq-question" onclick="this.parentElement.classList.toggle(&#39;open&#39;)">
+        <button class="faq-question" aria-expanded="false" onclick="var o=this.parentElement.classList.toggle(&#39;open&#39;);this.setAttribute(&#39;aria-expanded&#39;,o)">
           Should I bring cash or a card?
         </button>
         <div class="faq-answer">
-          Cash in Thai baht is the norm. Some venues take cards, often with a surcharge, and smaller places may not take them at all. Carrying 1.2 to 1.5 times your intended budget in cash is the safe approach.
+          Cash in Thai THB is the norm. Some venues take cards, often with a surcharge, and smaller places may not take them at all. Carrying 1.2 to 1.5 times your intended budget in cash is the safe approach.
         </div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-question" onclick="this.parentElement.classList.toggle(&#39;open&#39;)">
+        <button class="faq-question" aria-expanded="false" onclick="var o=this.parentElement.classList.toggle(&#39;open&#39;);this.setAttribute(&#39;aria-expanded&#39;,o)">
           Do listed prices include service charge and VAT?
         </button>
         <div class="faq-answer">
@@ -827,7 +828,7 @@ footer {
       </div>
 
       <div class="faq-item">
-        <button class="faq-question" onclick="this.parentElement.classList.toggle(&#39;open&#39;)">
+        <button class="faq-question" aria-expanded="false" onclick="var o=this.parentElement.classList.toggle(&#39;open&#39;);this.setAttribute(&#39;aria-expanded&#39;,o)">
           Is it cheaper per person in a group?
         </button>
         <div class="faq-answer">
@@ -836,7 +837,7 @@ footer {
       </div>
 
       <div class="faq-item">
-        <button class="faq-question" onclick="this.parentElement.classList.toggle(&#39;open&#39;)">
+        <button class="faq-question" aria-expanded="false" onclick="var o=this.parentElement.classList.toggle(&#39;open&#39;);this.setAttribute(&#39;aria-expanded&#39;,o)">
           What time should I arrive if I am watching the budget?
         </button>
         <div class="faq-answer">
@@ -845,7 +846,7 @@ footer {
       </div>
 
       <div class="faq-item">
-        <button class="faq-question" onclick="this.parentElement.classList.toggle(&#39;open&#39;)">
+        <button class="faq-question" aria-expanded="false" onclick="var o=this.parentElement.classList.toggle(&#39;open&#39;);this.setAttribute(&#39;aria-expanded&#39;,o)">
           How late can you stay out around Asok?
         </button>
         <div class="faq-answer">
