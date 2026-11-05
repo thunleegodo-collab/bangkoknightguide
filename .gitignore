@@ -2,3 +2,8 @@
 .DS_Store
 Thumbs.db
 *.log
+
+# local only
+CLAUDE.md
+QA_CHECKLIST.md
+tools/
