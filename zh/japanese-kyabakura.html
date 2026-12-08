@@ -532,6 +532,17 @@ table.compare tr:last-child td { border-bottom: none; }
   text-decoration: none; transition: opacity 0.2s;
 }
 .btn-line:hover { opacity: 0.88; }
+.btn-orange {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--orange); color: #fff;
+  font-weight: 700; font-size: 14px;
+  padding: 14px 32px; border-radius: 8px;
+  text-decoration: none; transition: opacity 0.2s; font-family: inherit;
+}
+.btn-orange:hover { opacity: 0.88; }
+.final-cta-btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+@media (max-width: 600px) { .final-cta-btns { flex-direction: column; } }
+
 
 /* ── FOOTER ── */
 footer {
@@ -661,6 +672,7 @@ footer {
         <li><a href="#area">区域</a></li>
         <li><a href="#price">收费方式</a></li>
         <li><a href="#howto">第一次去的5个要点</a></li>
+        <li><a href="#club">日式陪酒吧实例：Club LINE23</a></li>
         <li><a href="#faq">常见问题</a></li>
       </ol>
     </div>
@@ -787,6 +799,31 @@ footer {
         <li>多准备现金（泰铢） ― 有的店不能刷卡，或刷卡要收手续费</li>
         <li>事先想好怎么回去 ― 深夜乘出租车或用叫车App回酒店比较安全</li>
       </ol>
+    </section>
+
+    <!-- Section: Club LINE23 -->
+    <section id="club" class="fade-in">
+      <h2>日式陪酒吧实例：Club LINE23</h2>
+      <p>位于素坤逸23巷的 <strong>Club LINE23</strong>，是由日本公司经营的日式陪酒吧。泰籍陪酒小姐以日式服务接待客人，店内常驻日本工作人员。</p>
+      <ol class="numbered-list">
+        <li>距BTS阿索克站步行约7分钟（从素坤逸23巷右转，走到巷子尽头）</li>
+        <li>可供2〜6人使用的完全独立VIP包间</li>
+        <li>入店前可以先看人再挑选</li>
+        <li>首次到店：第1小时1,000泰铢（2026年12月店方提供的信息。服务费、税和饮品是否另计，请到店确认）</li>
+        <li>营业时间 20:00〜次日1:00（周日休息）</li>
+      </ol>
+      <div class="final-cta">
+        <div class="final-cta-eyebrow">预约・咨询</div>
+        <h2>Club LINE23</h2>
+        <p>当天是否有空位，可以通过 LINE 咨询。</p>
+        <div class="final-cta-btns">
+          <a href="https://clubline23-bangkok.com/?utm_source=bangkoknightguide&amp;utm_medium=referral&amp;utm_campaign=zh-hans&amp;utm_content=kyabakura-cta" target="_blank" rel="noopener" class="btn-orange">Club LINE23 官方网站</a>
+          <a href="https://line.me/R/ti/p/@624xdwsf" target="_blank" rel="noopener noreferrer" class="btn-line">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+            预约Club LINE23
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- Section: FAQ -->

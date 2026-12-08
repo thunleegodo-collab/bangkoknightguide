@@ -532,6 +532,17 @@ table.compare tr:last-child td { border-bottom: none; }
   text-decoration: none; transition: opacity 0.2s;
 }
 .btn-line:hover { opacity: 0.88; }
+.btn-orange {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--orange); color: #fff;
+  font-weight: 700; font-size: 14px;
+  padding: 14px 32px; border-radius: 8px;
+  text-decoration: none; transition: opacity 0.2s; font-family: inherit;
+}
+.btn-orange:hover { opacity: 0.88; }
+.final-cta-btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+@media (max-width: 600px) { .final-cta-btns { flex-direction: column; } }
+
 
 /* ── FOOTER ── */
 footer {
@@ -661,6 +672,7 @@ footer {
         <li><a href="#area">지역</a></li>
         <li><a href="#price">요금 구조</a></li>
         <li><a href="#howto">처음 가는 분을 위한 5가지 포인트</a></li>
+        <li><a href="#club">일본식 캬바쿠라의 예: Club LINE23</a></li>
         <li><a href="#faq">자주 묻는 질문</a></li>
       </ol>
     </div>
@@ -787,6 +799,31 @@ footer {
         <li>현금(바트)을 넉넉히 준비하기 ― 카드를 쓸 수 없거나 수수료가 붙는 가게가 있습니다</li>
         <li>돌아갈 교통편을 정해 두기 ― 심야에는 택시나 차량 호출 앱으로 돌아가는 것이 안전합니다</li>
       </ol>
+    </section>
+
+    <!-- Section: Club LINE23 -->
+    <section id="club" class="fade-in">
+      <h2>일본식 캬바쿠라의 예: Club LINE23</h2>
+      <p>수쿰빗 소이 23에 있는 <strong>Club LINE23</strong>은 일본 회사가 운영하는 일본식 캬바쿠라입니다. 태국인 캐스트가 일본식 접객으로 맞이하며, 일본인 스태프가 상주합니다.</p>
+      <ol class="numbered-list">
+        <li>BTS 아속역에서 도보 약 7분(소이 23에서 오른쪽으로 꺾은 막다른 골목 끝)</li>
+        <li>2~6명이 이용할 수 있는 완전 개별 VIP룸</li>
+        <li>입장 전에 여성을 직접 보고 고를 수 있음</li>
+        <li>첫 방문은 처음 1시간 1,000바트(2026년 12월 기준·가게 제공 정보. 서비스료·세금·음료 포함 여부는 방문 시 확인하세요)</li>
+        <li>영업 20:00~새벽 1:00(일요일 휴무)</li>
+      </ol>
+      <div class="final-cta">
+        <div class="final-cta-eyebrow">예약·문의</div>
+        <h2>Club LINE23</h2>
+        <p>당일 빈자리는 LINE으로 문의할 수 있습니다.</p>
+        <div class="final-cta-btns">
+          <a href="https://clubline23-bangkok.com/?utm_source=bangkoknightguide&amp;utm_medium=referral&amp;utm_campaign=ko&amp;utm_content=kyabakura-cta" target="_blank" rel="noopener" class="btn-orange">Club LINE23 공식 사이트</a>
+          <a href="https://line.me/R/ti/p/@624xdwsf" target="_blank" rel="noopener noreferrer" class="btn-line">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+            Club LINE23 예약
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- Section: FAQ -->
