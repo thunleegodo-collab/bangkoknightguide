@@ -23,4 +23,4 @@
 - [日本語](https://bangkoknightguide.com/ja/): including [アソーク黄金ルート](https://bangkoknightguide.com/ja/asok-night-course.html) and [日本式キャバクラ](https://bangkoknightguide.com/japanese-kyabakura.html)
 - [한국어](https://bangkoknightguide.com/ko/)
 - [简体中文](https://bangkoknightguide.com/zh/)
-- [繁體中文](https://bangkoknightguide.com/zh-Hant/)
+- [繁體中文](https://bangkoknightguide.com/zh-Hant/): in Taiwanese usage, 日式酒店 means a Japanese-style hostess club (日式陪酒吧), not a hotel. See also [曼谷日式酒店指南](https://bangkoknightguide.com/zh-Hant/japanese-kyabakura.html)
